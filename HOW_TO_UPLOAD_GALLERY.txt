@@ -1,0 +1,29 @@
+NOE’ NAILS SPA — GALLERY UPLOAD GUIDE
+
+Website: noenailspa.com
+GitHub: https://github.com/cozynailandheadspa2025/noe-nail-spa
+
+FIRST TIME — upload all files from this ZIP into the ROOT of the GitHub repository:
+index.html, services.html, gallery.html, assets/ and its subfolders.
+Do not upload the ZIP itself, and do not add an extra NOE_Gallery_Upgrade folder.
+
+LATER — TO ADD YOUR OWN PHOTOS (NO HTML EDITING):
+1. Sign in to GitHub and open the repository.
+2. Open assets/gallery/nails/ for nail photos, assets/gallery/pedicures/ for pedicure photos,
+   or assets/gallery/lashes/ for lash photos.
+3. Choose Add file > Upload files, select JPG, JPEG, PNG, WEBP, or AVIF images from your computer.
+4. Click Commit changes.
+5. Visit https://noenailspa.com/gallery.html and refresh the page to view your new photos.
+
+Gallery auto-detects images from public GitHub repository folders via GitHub's public API.
+It requires Internet, a public repository, and normal GitHub API availability.
+It does NOT require you to edit index.html or gallery.html when uploading new images.
+If GitHub API access is temporarily unavailable, curated illustrative images are displayed as a fallback.
+
+Tips:
+- Use simple filenames, e.g. pink-french-nails.jpg or cat-eye-lashes.jpg.
+- Upload 1200–1800px images, ideally below 1 MB each, to help pages load quickly.
+- Upload photos only with permission from clients pictured.
+- GitHub is public: all uploaded photos can be viewed and downloaded by others.
+- The site has a 12-photo initial display and a Load More Photos button.
+- Your previous prices, Pedicure descriptions, booking link, Facebook, Instagram, TikTok, maps and contact details are unchanged.

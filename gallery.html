@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Photo Gallery | NOE’ Nails Spa · Spring TX</title><meta name="description" content="Explore nail art, manicure, pedicure and lash extension photos from NOE’ Nails Spa in Spring, Texas. View our beauty gallery and book your next appointment.">
+<style>
+    :root{
+      --bg:#fffbf7;
+      --cream:#f7efe6;
+      --soft:#f0e4d6;
+      --sand:#e3d0bb;
+      --latte:#d2b496;
+      --gold:#b58b5a;
+      --gold-deep:#9d7446;
+      --text:#5d4a3b;
+      --muted:#877362;
+      --white:#ffffff;
+      --shadow:0 18px 45px rgba(98,71,44,.10);
+      --radius:24px;
+      --container:min(1180px, calc(100% - 40px));
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial, Helvetica, sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    button{font:inherit}
+    .container{width:var(--container);margin:auto}
+    .serif{font-family:Georgia, 'Times New Roman', serif}
+    .eyebrow{display:inline-block;font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:var(--gold);font-weight:700}
+    .section{padding:90px 0}
+    .section-title{font:normal clamp(34px,4vw,56px) Georgia, 'Times New Roman', serif;line-height:1.12;margin:16px 0 12px}
+    .section-copy{max-width:620px;color:var(--muted);margin:0 auto}
+    .btn-row{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--text);border:1px solid var(--text);color:#fff;font-size:12px;letter-spacing:.16em;text-transform:uppercase;transition:transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;cursor:pointer}
+    .btn:hover{background:var(--gold);border-color:var(--gold)}
+    .btn.alt{background:transparent;color:var(--text);border-color:#cbb39a}
+    .btn.alt:hover{background:var(--cream)}
+    .btn.book-primary{background:linear-gradient(135deg,#c79b62 0%, #a77847 100%);border-color:#a77847;color:#fff;box-shadow:0 12px 28px rgba(181,139,90,.34), 0 0 0 4px rgba(199,155,98,.16);font-weight:700;letter-spacing:.20em;position:relative}
+    .btn.book-primary:hover{background:linear-gradient(135deg,#d4a873 0%, #b38351 100%);border-color:#b38351;color:#fff;transform:translateY(-2px);box-shadow:0 16px 34px rgba(181,139,90,.42), 0 0 0 6px rgba(199,155,98,.18)}
+    .nav-links .btn.book-primary{padding:15px 28px;min-width:148px}
+    .btn.book-primary::after{content:"";width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 10px rgba(255,255,255,.7);display:inline-block;margin-left:4px;opacity:.95}
+
+    header{position:sticky;top:0;z-index:30;background:rgba(255,251,247,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(205,182,156,.35)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:14px;min-width:0}
+    .brand img{height:50px;width:auto;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+    .brand-text{min-width:0}
+    .brand-text strong{display:block;font:normal 24px Georgia,serif;letter-spacing:.08em}
+    .brand-text span{display:block;font-size:10px;letter-spacing:.33em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+    .nav-links{display:flex;align-items:center;gap:26px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+    .nav-links a{color:var(--muted)}
+    .nav-links a:hover{color:var(--gold-deep)}
+    .menu-toggle{display:none;background:none;border:0;font-size:28px;color:var(--text)}
+
+    .hero{padding:34px 0 36px}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:28px;align-items:stretch}
+    .hero-copy{background:linear-gradient(145deg,#fbf5ee,#efdfcf);border-radius:32px;padding:clamp(30px,4vw,58px);display:flex;flex-direction:column;justify-content:center;min-height:640px;box-shadow:var(--shadow)}
+    .hero-copy h1{font:normal clamp(48px,6vw,86px) Georgia,'Times New Roman',serif;line-height:.98;margin:20px 0 18px;color:#503f31}
+    .hero-copy p{font-size:16px;color:var(--muted);max-width:500px;margin:0 0 30px}
+    .hero-points{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 34px;padding:0;list-style:none}
+    .hero-points li{padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid rgba(197,169,137,.35);font-size:12px;letter-spacing:.10em;text-transform:uppercase;color:var(--text)}
+    .hero-image{border-radius:32px;overflow:hidden;box-shadow:var(--shadow);min-height:640px}
+    .hero-image img{width:100%;height:100%;object-fit:cover}
+
+    .intro{padding-top:18px;padding-bottom:12px}
+    .intro-card{background:var(--white);border-radius:28px;padding:26px 28px;border:1px solid rgba(210,191,168,.5);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .intro-card div{padding:8px 10px}
+    .intro-card h3{font:normal 22px Georgia,serif;margin:0 0 10px}
+    .intro-card p{margin:0;color:var(--muted);font-size:14px}
+
+    .center-head{text-align:center;margin-bottom:40px}
+    .services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+    .service-card{background:var(--white);border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(216,197,176,.55)}
+    .service-card img{width:100%;aspect-ratio:5/4;object-fit:cover}
+    .service-body{padding:26px}
+    .service-num{font:normal 16px Georgia,serif;letter-spacing:.16em;color:var(--gold)}
+    .service-body h3{font:normal 34px Georgia,serif;margin:8px 0 10px}
+    .service-body p{margin:0;color:var(--muted)}
+
+    .about{background:linear-gradient(180deg,#f9f2ea 0%, #fffbf7 100%)}
+    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+    .about-image{border-radius:32px;overflow:hidden;box-shadow:var(--shadow)}
+    .about-image img{width:100%;height:100%;object-fit:cover}
+    .about-copy p{color:var(--muted);margin:0 0 16px}
+    .about-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:28px 0 0;padding:0;list-style:none}
+    .about-list li{background:#fff;border:1px solid rgba(216,197,176,.55);padding:16px 18px;border-radius:18px;font-size:14px;color:var(--text);box-shadow:0 8px 20px rgba(98,71,44,.06)}
+
+    .gallery-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:18px}
+    .gallery-grid .tile{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);min-height:250px}
+    .gallery-grid .tile img{width:100%;height:100%;object-fit:cover}
+    .gallery-grid .tile.tall{grid-row:span 2;min-height:520px}
+    .gallery-grid .tile.copy{background:linear-gradient(150deg,#f5ebe0,#ead8c5);padding:32px;display:flex;flex-direction:column;justify-content:center}
+    .gallery-grid .tile.copy h3{font:normal 38px Georgia,serif;margin:8px 0 14px}
+    .gallery-grid .tile.copy p{margin:0;color:var(--muted)}
+
+    .cta{padding:80px 0}
+    .cta-box{background:linear-gradient(135deg,#5d4a3b,#7a5e49);color:#fff;border-radius:32px;padding:44px 38px;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;box-shadow:var(--shadow)}
+    .cta-box p{margin:0;color:#efe4da}
+    .cta-actions{display:flex;justify-content:flex-end;gap:14px;flex-wrap:wrap}
+    .cta .btn{background:#fff;color:var(--text);border-color:#fff}
+    .cta .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+    .cta .btn.alt:hover{background:rgba(255,255,255,.08)}
+
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .contact-card,.hours-card{background:#fff;border:1px solid rgba(216,197,176,.55);border-radius:28px;padding:28px;box-shadow:var(--shadow)}
+    .contact-card h3,.hours-card h3{font:normal 30px Georgia,serif;margin:0 0 14px}
+    .detail-list{margin:0;padding:0;list-style:none}
+    .detail-list li{padding:14px 0;border-bottom:1px solid #eee1d4}
+    .detail-list li:last-child{border-bottom:0;padding-bottom:0}
+    .detail-label{display:block;font-size:11px;letter-spacing:.20em;text-transform:uppercase;color:var(--gold)}
+    .detail-value{display:block;margin-top:4px;color:var(--muted);overflow-wrap:anywhere}.detail-value a,.note a,footer a{color:var(--gold-deep);text-decoration:underline;text-underline-offset:3px}footer a{color:inherit}.directions-link{display:inline-flex;margin-top:10px;padding:9px 16px;border:1px solid #cbb39a;border-radius:999px;color:var(--gold-deep);font-size:12px;letter-spacing:.08em}.directions-link:hover{background:var(--cream)}
+    .hours-table{display:grid;grid-template-columns:1fr auto;gap:10px 20px;color:var(--muted);font-size:15px}
+    .hours-table strong{color:var(--text);font-weight:600}
+    .note{margin-top:18px;font-size:13px;color:var(--muted);background:var(--cream);padding:14px 16px;border-radius:16px}
+
+    footer{padding:36px 0 50px;color:var(--muted)}
+    .footer-box{padding-top:28px;border-top:1px solid rgba(210,191,168,.55);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-brand{display:flex;align-items:center;gap:14px}
+    .footer-brand img{height:48px;width:auto;border-radius:8px}
+    .small{font-size:13px}
+
+    @media (max-width: 980px){
+      .hero-grid,.about-grid,.cta-box,.contact-grid{grid-template-columns:1fr}
+      .services-grid{grid-template-columns:1fr}
+      .gallery-grid{grid-template-columns:1fr 1fr}
+      .gallery-grid .tile.tall{grid-row:auto;min-height:320px}
+      .cta-actions{justify-content:flex-start}
+      .intro-card{grid-template-columns:1fr}
+    }
+    @media (max-width: 760px){
+      .nav{height:74px}
+      .menu-toggle{display:block}
+      .nav-links{display:none;position:absolute;top:74px;left:0;right:0;background:rgba(255,251,247,.98);padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid rgba(205,182,156,.35)}
+      .nav-links.show{display:flex}
+      .brand img{height:44px}
+      .brand-text strong{font-size:20px}
+      .hero-copy,.hero-image{min-height:auto}
+      .section{padding:72px 0}
+      .gallery-grid{grid-template-columns:1fr}
+      .gallery-grid .tile{min-height:320px}
+      .gallery-grid .tile.copy{min-height:auto}
+      .about-list{grid-template-columns:1fr}
+      .hero-copy h1{font-size:56px}
+    }
+  
+/* Location and social connection components — original NOE’ visual style */
+.noe-connect{padding-top:10px;padding-bottom:86px}
+.noe-connect-top{text-align:center;max-width:690px;margin:0 auto 30px}
+.noe-connect-top h2{font:normal clamp(35px,4vw,51px) Georgia,serif;line-height:1.12;margin:12px 0}
+.noe-connect-top p{margin:0;color:var(--muted)}
+.noe-connect-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(290px,.7fr);gap:22px;align-items:stretch}
+.noe-map-card,.noe-social-panel{background:#fff;border:1px solid #e5d6c5;border-radius:26px;box-shadow:var(--shadow);overflow:hidden}
+.noe-map-frame{height:365px;background:linear-gradient(145deg,#f6eadd,#ead8c3);position:relative}
+.noe-map-frame iframe{display:block;width:100%;height:100%;border:0}
+.noe-map-meta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:22px 24px}
+.noe-map-meta strong{display:block;font:normal 24px Georgia,serif}
+.noe-map-meta span{display:block;font-size:14px;color:var(--muted)}
+.noe-map-link{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;border-radius:999px;background:var(--text);color:#fff;padding:12px 19px;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.noe-map-link:hover{background:var(--gold)}
+.noe-social-panel{padding:26px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(145deg,#fffdfb,#f7ede2)}
+.noe-social-panel h3{font:normal 34px Georgia,serif;line-height:1.16;margin:10px 0}
+.noe-social-panel p{color:var(--muted);font-size:14px;margin:0 0 22px}
+.noe-social-links{display:grid;gap:11px}
+.noe-social-link{display:flex;align-items:center;gap:13px;text-align:left;width:100%;background:#fff;border:1px solid #decbb5;border-radius:16px;padding:11px 13px;color:var(--text);transition:.2s ease}
+a.noe-social-link:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 24px #a68b7127}
+.noe-social-link .noe-social-icon{width:43px;height:43px;flex-shrink:0;border-radius:13px;display:grid;place-items:center;background:#f4e8da;color:var(--gold-deep)}
+.noe-social-copy{flex:1;min-width:0}
+.noe-social-copy strong{display:block;font-size:15px}
+.noe-social-copy small{display:block;color:var(--muted);font-size:11px;line-height:1.45}
+.noe-social-link.is-pending{opacity:.78;cursor:default}
+.noe-social-panel .noe-social-note{font-size:11px;color:var(--muted);margin:15px 0 0}
+.noe-footer-social{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.noe-footer-social a,.noe-footer-social span{display:inline-flex;align-items:center;gap:6px;border:1px solid #cdb9a1;border-radius:999px;padding:6px 11px;font-size:12px;text-decoration:none;color:var(--muted)}
+.noe-footer-social a:hover{border-color:var(--gold-deep);color:var(--gold-deep)}
+.noe-footer-social svg{width:16px;height:16px}
+.noe-footer-social span.is-pending{opacity:.65}
+.noe-mini-connect{padding:32px 0 56px}
+.noe-mini-card{background:#fffaf4;border:1px solid #e5d6c5;border-radius:22px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.noe-mini-card h3{font:normal 27px Georgia,serif;margin:3px 0 8px}
+.noe-mini-card p{color:var(--muted);font-size:13px;margin:0}
+@media(max-width:850px){.noe-connect-grid{grid-template-columns:1fr}.noe-map-frame{height:340px}}
+@media(max-width:550px){.noe-connect{padding-bottom:60px}.noe-map-frame{height:305px}.noe-map-meta{padding:20px}.noe-social-panel{padding:22px}.noe-map-link{width:100%;justify-content:center}.noe-mini-card{display:block}.noe-mini-card .noe-footer-social{margin-top:16px}}
+
+
+/* Appointment booking: easy to reach on phones and desktops */
+.mobile-book{display:none}
+@media(max-width:760px){
+  body{padding-bottom:78px}
+  .mobile-book{display:flex;position:fixed;z-index:50;bottom:14px;left:calc(50% - min(230px, calc(100% - 36px)) / 2);width:min(230px, calc(100% - 36px));align-items:center;justify-content:center;gap:10px;padding:14px 22px;border:1px solid #b58b5a;border-radius:999px;background:#5d4a3b;color:#fff;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 8px 22px rgba(65,42,27,.25)}
+  .mobile-book:focus-visible{outline:3px solid #bd945d;outline-offset:3px}
+}
+
+
+.gallery-page {padding:34px 0 90px}
+.gallery-hero {display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:26px;min-height:370px;margin-bottom:50px}
+.gallery-hero-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,4.5vw,58px);background:linear-gradient(138deg,#f9f0e5 0%,#eee0cf 100%);border-radius:30px;border:1px solid #e6d5c1}
+.gallery-hero h1{font:normal clamp(52px,6vw,86px) Georgia,serif;line-height:1.02;margin:16px 0 20px;color:#624a38}
+.gallery-hero p{max-width:450px;color:#806c5d;margin:0;font-size:16px}
+.gallery-hero-photo{min-height:370px;border-radius:30px;overflow:hidden;box-shadow:var(--shadow)}
+.gallery-hero-photo img{width:100%;height:100%;object-fit:cover}
+.gallery-titlebar{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.gallery-titlebar h2{font:normal clamp(30px,3.5vw,45px) Georgia,serif;line-height:1.13;margin:7px 0 4px}
+.gallery-titlebar p{color:var(--muted);margin:0;font-size:14px}
+.gallery-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 30px}
+.gallery-tab{appearance:none;border:1px solid #d9c5ae;background:#fff;border-radius:999px;padding:12px 23px;color:#755d49;cursor:pointer;font-size:13px;font-weight:600;letter-spacing:.05em;min-height:44px;transition:.2s ease}
+.gallery-tab:hover{border-color:#a77b4d;background:#f8f0e8}
+.gallery-tab[aria-selected="true"]{background:#7b5a41;color:#fff;border-color:#7b5a41;box-shadow:0 6px 20px #8f6e5033}
+.gallery-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gallery-card{padding:0;border:0;position:relative;cursor:zoom-in;overflow:hidden;border-radius:20px;background:#f1e6d9;aspect-ratio:4/5;text-align:left;box-shadow:0 10px 26px #6d513d12;transition:transform .2s ease,box-shadow .2s ease}
+.gallery-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px #6d513d22}
+.gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.gallery-card:hover img{transform:scale(1.04)}
+.gallery-overlay{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;gap:8px;align-items:center;padding:48px 17px 17px;color:#fff;background:linear-gradient(transparent,rgba(32,24,18,.72));font-size:14px;font-weight:600}
+.gallery-overlay small{font-size:11px;text-transform:uppercase;letter-spacing:.12em;opacity:.9}
+.gallery-caption{color:var(--muted);font-size:12px;margin:20px 0 4px}
+.gallery-more{display:flex;justify-content:center;margin-top:30px}
+.gallery-more[hidden]{display:none}
+.gallery-empty{border:1px dashed #d9c5ae;border-radius:20px;padding:38px 26px;text-align:center;color:var(--muted);background:#fffaf5}
+.gallery-empty[hidden]{display:none}
+.gallery-last-section{margin-top:70px;background:#f7efe6;border:1px solid #e7d4c0;border-radius:26px;padding:30px 34px;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+.gallery-last-section h2{font:normal 29px Georgia,serif;margin:4px 0 10px}
+.gallery-last-section p{margin:0;color:var(--muted);max-width:600px}
+.lightbox[hidden]{display:none}
+.lightbox{position:fixed;inset:0;z-index:120;background:rgba(22,19,18,.94);display:flex;align-items:center;justify-content:center;padding:58px 70px 68px}
+.lightbox-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;max-width:min(100%,1100px);max-height:100%;gap:10px}
+.lightbox-inner img{max-width:100%;max-height:calc(100dvh - 175px);width:auto;height:auto;object-fit:contain;border-radius:12px;box-shadow:0 12px 45px #0005}
+.lightbox-caption{color:#f4e7d9;text-align:center;font-size:14px;line-height:1.5}
+.lightbox-close,.lightbox-nav{position:absolute;display:grid;place-items:center;width:44px;height:44px;border:1px solid #ffffff55;border-radius:999px;background:#ffffff19;color:#fff;cursor:pointer;font-size:23px}
+.lightbox-close{right:22px;top:18px}
+.lightbox-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lightbox-next{right:18px;top:50%;transform:translateY(-50%)}
+.lightbox-close:hover,.lightbox-nav:hover{background:#fff4}
+button:focus-visible,a:focus-visible{outline:3px solid #b38a55;outline-offset:4px}
+@media(max-width:850px){.gallery-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-hero{grid-template-columns:1fr}.gallery-hero-photo{min-height:270px;max-height:380px}.gallery-page{padding-top:22px}}
+@media(max-width:550px){.gallery-tiles{gap:12px}.gallery-card{border-radius:14px}.gallery-overlay{font-size:12px;padding:37px 12px 12px}.gallery-overlay small{font-size:10px}.gallery-hero-copy{padding:35px 25px}.gallery-hero h1{font-size:55px}.gallery-hero-photo{min-height:245px}.gallery-tabs{gap:8px}.gallery-tab{padding:10px 16px;font-size:12px}.gallery-last-section{padding:25px}.lightbox{padding:75px 12px 100px}.lightbox-inner img{max-height:calc(100dvh - 210px)}.lightbox-prev{left:7px;top:auto;bottom:24px;transform:none}.lightbox-next{right:7px;top:auto;bottom:24px;transform:none}.lightbox-close{right:12px;top:16px}}
+</style></head><body>
+<header><div class="container nav">
+<a class="brand" href="index.html#home" aria-label="NOE’ Nails Spa homepage"><img src="assets/logo.jpg" alt="NOE’ Nails Spa logo"/><span class="brand-text"><strong>NOE’</strong><span>Nails Spa</span></span></a>
+<button class="menu-toggle" aria-expanded="false" aria-label="Open menu" onclick="toggleMenu(this)">☰</button>
+<nav class="nav-links" id="navLinks"><a href="index.html#home">Home</a><a href="services.html">Services</a><a href="index.html#about">About</a><a aria-current="page" href="gallery.html">Gallery</a><a href="index.html#contact">Contact</a><a class="btn book-primary" href="https://noenailspa6069.simplepos.us/new-home" target="_blank" rel="noopener noreferrer">Book Now</a></nav>
+</div></header>
+<main class="gallery-page"><div class="container">
+<div class="gallery-hero"><div class="gallery-hero-copy"><span class="eyebrow">NOE’ Nails Spa · Spring, Texas</span><h1>Our Gallery</h1><p>Beautiful details, thoughtful design, and the moments that make every visit special. Find inspiration for your next appointment.</p><div style="margin-top:27px"><a class="btn book-primary" href="https://noenailspa6069.simplepos.us/new-home" target="_blank" rel="noopener noreferrer">Book Your Visit ↗</a></div></div><div class="gallery-hero-photo"><img src="assets/gallery-nails.webp" alt="Elegant nude-pink manicure inspiration"></div></div>
+<div class="gallery-titlebar"><div><span class="eyebrow">Beautiful Details</span><h2>Find Your Inspiration</h2><p>Browse nail looks, pedicure moments, and lash styles.</p></div></div>
+<div class="gallery-tabs" id="galleryTabs" role="tablist" aria-label="Gallery categories">
+<button class="gallery-tab" role="tab" type="button" aria-selected="true" tabindex="0" data-category="all">All Photos</button>
+<button class="gallery-tab" role="tab" type="button" aria-selected="false" tabindex="-1" data-category="nails">Nails</button>
+<button class="gallery-tab" role="tab" type="button" aria-selected="false" tabindex="-1" data-category="pedicures">Pedicures</button>
+<button class="gallery-tab" role="tab" type="button" aria-selected="false" tabindex="-1" data-category="lashes">Lashes</button>
+</div>
+<div id="galleryGrid" class="gallery-tiles" aria-live="polite"></div><div id="galleryEmpty" class="gallery-empty" hidden>New photos are on their way. Check back for more inspiration.</div>
+<div id="galleryMore" class="gallery-more" hidden><button class="btn alt" type="button">Load More Photos</button></div>
+<p class="gallery-caption" id="galleryStatus">Preview images shown for inspiration. Real salon photos will appear here as they’re added.</p>
+<div class="gallery-last-section"><div><span class="eyebrow">Your Next Beautiful Moment</span><h2>Inspired by something you love?</h2><p>Book your next manicure, pedicure, or lash appointment at NOE’ Nails Spa.</p></div><a class="btn book-primary" href="https://noenailspa6069.simplepos.us/new-home" rel="noopener noreferrer" target="_blank">Book Now ↗</a></div>
+</div></main><footer>
+    <div class="container footer-box">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="NOE' Nails Spa logo" />
+        <div>
+          <div class="serif" style="font-size:24px;letter-spacing:.08em;color:var(--text)">NOE'</div>
+          <div style="font-size:10px;letter-spacing:.34em;text-transform:uppercase">Nails Spa</div>
+        </div>
+      </div>
+      <div class="small">4720 FM 2920, Suite 6, Spring, TX 77388 · <a href="tel:+18324474590">(832) 447-4590</a> · <a href="mailto:noenailspa@gmail.com">noenailspa@gmail.com</a> · noenailspa.com · © <span id="year"></span> NOE' Nails Spa</div>
+    </div>
+  <div class="container noe-footer-social" style="margin-top:20px" aria-label="Social media links"><a href="https://www.facebook.com/share/1JnkyDMtuo/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="NOE’ Nails Spa Facebook"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" fill="currentColor"><path d="M13.8 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.2H7.5V13h2.9v8h3.4z"/></svg>Facebook</a>
+<a href="https://www.instagram.com/linanguyenps86" target="_blank" rel="noopener noreferrer" aria-label="NOE’ Nails Spa Instagram"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+<a href="https://www.tiktok.com/@mainguyen0344" target="_blank" rel="noopener noreferrer" aria-label="Visit @mainguyen0344 on TikTok"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" fill="currentColor"><path d="M15.4 2h-3.1v13.4c0 1.9-1.4 3-3 3-1.7 0-2.8-1.1-2.8-2.6s1.2-2.7 2.8-2.7c.4 0 .7.1 1.1.2v-3.2a8 8 0 0 0-1.1-.1C5.9 10 3.3 12.6 3.3 16s2.6 5.4 5.9 5.4c3.5 0 6.2-2.6 6.2-6.2V8.1c1.4 1.2 3.2 1.8 5.3 1.8V6.7a6.2 6.2 0 0 1-5.3-4.7z"/></svg>TikTok</a></div>
+</footer>
+<a class="mobile-book" href="https://noenailspa6069.simplepos.us/new-home" target="_blank" rel="noopener noreferrer">Book Now ↗</a>
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden><button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close photo">×</button><button id="lightboxPrev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous photo">‹</button><div class="lightbox-inner"><img id="lightboxImage" alt=""><div id="lightboxCaption" class="lightbox-caption"></div></div><button id="lightboxNext" class="lightbox-nav lightbox-next" type="button" aria-label="Next photo">›</button></div>
+<script>
+const OWNER = 'cozynailandheadspa2025';
+const REPO = 'noe-nail-spa';
+const BRANCH = 'main';
+const CATEGORIES = ['nails', 'pedicures', 'lashes'];
+const FALLBACK = {
+  nails: [
+    { src:'assets/gallery-nails.webp', label:'Nail inspiration' },
+    { src:'assets/manicure.webp', label:'Manicure inspiration' },
+    { src:'assets/hero.webp', label:'Soft nude nails' }
+  ],
+  pedicures: [{src:'assets/pedicure.webp', label:'Spa pedicure inspiration'}],
+  lashes: [{src:'assets/lash.webp', label:'Lash inspiration'}]
+};
+const els = {
+  tabs: document.getElementById('galleryTabs'), grid: document.getElementById('galleryGrid'),
+  more: document.getElementById('galleryMore'), status: document.getElementById('galleryStatus'),
+  lightbox: document.getElementById('lightbox'), full: document.getElementById('lightboxImage'),
+  caption: document.getElementById('lightboxCaption'), empty: document.getElementById('galleryEmpty')
+};
+let photos = [], visible = [], filter = 'all', showCount = 12, activeImage = -1, previousFocus = null;
+const pretty = str => str.replace(/[-_]+/g, ' ').replace(/\.[^.]+$/, '').replace(/\s+/g, ' ').trim();
+const categoryLabel = cat => cat === 'nails' ? 'Nails' : cat === 'pedicures' ? 'Pedicures' : 'Lashes';
+const isPhoto = path => /\.(png|jpe?g|webp|avif)$/i.test(path);
+const pathUrl = path => path.split('/').map(encodeURIComponent).join('/');
+function demoPhotos() {
+  return CATEGORIES.flatMap(category => FALLBACK[category].map((entry, i) => ({
+    category, src:entry.src, label:entry.label, demo:true, name:`sample-${category}-${i}`
+  })));
+}
+function loadLocal() { photos=demoPhotos(); paint(); }
+function setTab(next) {
+  filter = next; showCount=12;
+  els.tabs.querySelectorAll('[data-category]').forEach(btn => {
+    const selected = btn.dataset.category === filter;
+    btn.setAttribute('aria-selected', String(selected));
+    btn.tabIndex = selected ? 0 : -1;
+  });
+  paint();
+}
+function paint() {
+  visible=photos.filter(x => filter === 'all' || x.category === filter);
+  const shown=visible.slice(0,showCount);
+  els.grid.replaceChildren();
+  for (let i=0;i<shown.length;i++) {
+    const p=shown[i];
+    const card=document.createElement('button');card.type='button';card.className='gallery-card';
+    card.setAttribute('aria-label', `View ${p.label} photo ${i+1}`);
+    const img=document.createElement('img');img.src=p.src;img.alt=p.label;img.loading='lazy';img.decoding='async';
+    const overlay=document.createElement('span');overlay.className='gallery-overlay';
+    const name=document.createElement('span');name.textContent=p.label;
+    const cat=document.createElement('small');cat.textContent=categoryLabel(p.category);
+    overlay.append(name,cat);card.append(img,overlay);
+    card.addEventListener('click', () => showLightbox(i));
+    els.grid.append(card);
+  }
+  els.empty.hidden=visible.length>0;
+  els.more.hidden=visible.length<=showCount;
+  if (photos.some(x => !x.demo)) {
+    els.status.textContent = 'A collection of work from NOE’ Nails Spa. New photos are added regularly.';
+  } else {
+    els.status.textContent = 'Preview images shown for inspiration. Our real nail, pedicure and lash photos will appear here as they’re added.';
+  }
+}
+function showLightbox(i) {
+  if (!visible[i]) return;
+  previousFocus=document.activeElement; activeImage=i;els.lightbox.hidden=false;
+  document.body.style.overflow='hidden';updateLightbox();document.getElementById('lightboxClose').focus();
+}
+function updateLightbox() {
+  const p=visible[activeImage]; if(!p) return;
+  els.full.src=p.src;els.full.alt=p.label;
+  els.caption.textContent=`${p.label} · ${activeImage+1} of ${visible.length}`;
+}
+function moveLightbox(step){if (activeImage<0) return;activeImage=(activeImage+step+visible.length)%visible.length;updateLightbox();}
+function closeLightbox(){els.lightbox.hidden=true;els.full.removeAttribute('src');document.body.style.overflow='';activeImage=-1;if(previousFocus?.focus)previousFocus.focus();}
+document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
+document.getElementById('lightboxPrev').addEventListener('click',()=>moveLightbox(-1));
+document.getElementById('lightboxNext').addEventListener('click',()=>moveLightbox(1));
+els.lightbox.addEventListener('click',e=>{if(e.target===els.lightbox)closeLightbox();});
+document.addEventListener('keydown',e=>{
+ if (!els.lightbox.hidden) {if(e.key==='Escape')closeLightbox();if(e.key==='ArrowLeft')moveLightbox(-1);if(e.key==='ArrowRight')moveLightbox(1);}
+});
+let swipeX=0;
+els.lightbox.addEventListener('touchstart',e=>{swipeX=e.changedTouches[0].screenX;},{passive:true});
+els.lightbox.addEventListener('touchend',e=>{const delta=e.changedTouches[0].screenX-swipeX;if(Math.abs(delta)>60)moveLightbox(delta<0?1:-1);},{passive:true});
+els.tabs.addEventListener('click',e=>{const btn=e.target.closest('button[data-category]');if(btn)setTab(btn.dataset.category);});
+els.more.addEventListener('click',()=>{showCount+=12;paint();});
+document.getElementById('year').textContent=new Date().getFullYear();
+function toggleMenu(btn){const nav=document.getElementById('navLinks');const show=nav.classList.toggle('show');btn.setAttribute('aria-expanded',String(show));}
+document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('navLinks').classList.remove('show');document.querySelector('.menu-toggle').setAttribute('aria-expanded','false');}));
+loadLocal();
+// This repository is public. GitHub's tree endpoint lists images by folder; no API key or editing of HTML is needed when adding photos.
+// If GitHub is temporarily unavailable (or a visitor is viewing offline), the illustrative local images remain visible.
+async function loadGithubGallery(){
+  try{
+    const api=`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
+    const response=await fetch(api,{headers:{'Accept':'application/vnd.github+json'}});
+    if(!response.ok)throw new Error(`GitHub API HTTP ${response.status}`);
+    const data=await response.json();
+    if(!Array.isArray(data.tree))throw new Error('GitHub listing unavailable');
+    const uploadByCategory={nails:[],pedicures:[],lashes:[]};
+    for(const item of data.tree){
+      if(item.type!=='blob' || !item.path || !isPhoto(item.path))continue;
+      const parts=item.path.split('/');
+      if(parts.length!==4 || parts[0]!=='assets' || parts[1]!=='gallery' || !CATEGORIES.includes(parts[2]))continue;
+      const category=parts[2];
+      uploadByCategory[category].push({category,name:parts[3],src:`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${pathUrl(item.path)}`,label:pretty(parts[3]),demo:false});
+    }
+    for(const key of CATEGORIES) uploadByCategory[key].sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));
+    const actualCount=CATEGORIES.reduce((acc,key)=>acc+uploadByCategory[key].length,0);
+    if(actualCount===0)return;
+    photos=CATEGORIES.flatMap(cat => uploadByCategory[cat].length ? uploadByCategory[cat] : demoPhotos().filter(p=>p.category===cat));
+    paint();
+  }catch(e){ /* Preview remains usable without GitHub API access. */ }
+}
+loadGithubGallery();
+</script>
+</body></html>

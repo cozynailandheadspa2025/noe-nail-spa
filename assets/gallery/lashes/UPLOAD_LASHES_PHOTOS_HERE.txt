@@ -1,0 +1,1 @@
+Upload JPG, PNG, or WEBP photos into this folder on GitHub. They will appear automatically under Lashes on the Gallery page.
